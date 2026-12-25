@@ -1,0 +1,25 @@
+{
+  "name": "koah-oa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently -n server,client \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dylanluo05/Koah-OA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dylanluo05/Koah-OA/issues"
+  },
+  "homepage": "https://github.com/Dylanluo05/Koah-OA#readme",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
